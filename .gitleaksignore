@@ -1,0 +1,6 @@
+# Test fixtures: fake values assigned to env vars in tests (reviewed, not secrets).
+190397c16111578a5a29d88cd26c0119b9c960cc:tests/integration/setup.js:generic-api-key:7
+190397c16111578a5a29d88cd26c0119b9c960cc:tests/integration/setup.js:generic-api-key:9
+190397c16111578a5a29d88cd26c0119b9c960cc:tests/unit/lib/mailbox.test.js:generic-api-key:22
+190397c16111578a5a29d88cd26c0119b9c960cc:tests/unit/middleware.test.js:generic-api-key:7
+190397c16111578a5a29d88cd26c0119b9c960cc:tests/unit/middleware.test.js:generic-api-key:85
