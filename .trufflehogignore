@@ -1,0 +1,3 @@
+# Fake values assigned to env vars in tests (reviewed, not secrets).
+^tests/integration/setup\.js$
+^tests/unit/lib/mailbox\.test\.js$
