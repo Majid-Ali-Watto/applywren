@@ -4,3 +4,4 @@
 190397c16111578a5a29d88cd26c0119b9c960cc:tests/unit/lib/mailbox.test.js:generic-api-key:22
 190397c16111578a5a29d88cd26c0119b9c960cc:tests/unit/middleware.test.js:generic-api-key:7
 190397c16111578a5a29d88cd26c0119b9c960cc:tests/unit/middleware.test.js:generic-api-key:85
+190397c16111578a5a29d88cd26c0119b9c960cc:tests/integration/auth.test.js:password-in-code:44
