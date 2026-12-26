@@ -392,5 +392,5 @@ html2pdf.js, lucide-react. Tests: Vitest, Testing Library, jsdom.
 
 ## 🤖 AI assistants
 
-[`AGENTS.md`](AGENTS.md) describes the architecture, conventions and pitfalls for
-AI coding agents, and [`CLAUDE.md`](CLAUDE.md) adds Claude Code specifics.
+[`CLAUDE.md`](CLAUDE.md) describes the architecture, conventions and pitfalls for
+Claude Code.
